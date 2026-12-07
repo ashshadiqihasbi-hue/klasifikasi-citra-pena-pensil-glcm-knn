@@ -1,0 +1,20 @@
+# Dataset asli tidak diunggah
+DATASET/
+
+# Hasil pengolahan berukuran besar
+RESULTS/GAMBAR_HASIL_PENGOLAHAN/
+RESULTS/GLCM/
+
+# Python virtual environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# File konfigurasi editor
+.vscode/
+.idea/
+
+# File sistem Windows
+Thumbs.db
+Desktop.ini
